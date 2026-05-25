@@ -1,0 +1,42 @@
+# IDE settings
+.idea/
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+.python-version
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large binary state files / models (Pickled data)
+*.pkl
+*.pickle
+*.h5
+*.pth
+*.pt
+*.onnx
+
+# Compressed archives (70MB-200MB dataset/train backups)
+*.zip
+*.tar.gz
+*.tgz
+*.rar
+
+# Visualizer gameplay videos (.mp4 renders of agent training runs)
+*.mp4
+*.avi
+*.mkv
+*.mov
+
+# Temporary evaluation outputs & data
+data/
+train/
+train_data4/
+output*.csv
+*.log
+.env
